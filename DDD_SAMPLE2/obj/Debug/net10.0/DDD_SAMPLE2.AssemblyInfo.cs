@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DDD_SAMPLE2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85f3a618ec87fbee58e788936a360f7fad05cab4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d95f4cd757ddf277b511f5db1a696bfa850b2979")]
 [assembly: System.Reflection.AssemblyProductAttribute("DDD_SAMPLE2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DDD_SAMPLE2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
