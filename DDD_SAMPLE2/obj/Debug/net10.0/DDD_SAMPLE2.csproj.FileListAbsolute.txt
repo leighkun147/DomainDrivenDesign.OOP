@@ -1,0 +1,5 @@
+C:\Users\Leykun Hagos\Desktop\git_repos\OOP_DataDrivenDev\DDD_SAMPLE2\obj\Debug\net10.0\DDD_SAMPLE2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leykun Hagos\Desktop\git_repos\OOP_DataDrivenDev\DDD_SAMPLE2\obj\Debug\net10.0\DDD_SAMPLE2.AssemblyInfoInputs.cache
+C:\Users\Leykun Hagos\Desktop\git_repos\OOP_DataDrivenDev\DDD_SAMPLE2\obj\Debug\net10.0\DDD_SAMPLE2.AssemblyInfo.cs
+C:\Users\Leykun Hagos\Desktop\git_repos\OOP_DataDrivenDev\DDD_SAMPLE2\obj\Debug\net10.0\DDD_SAMPLE2.csproj.CoreCompileInputs.cache
+C:\Users\Leykun Hagos\Desktop\git_repos\OOP_DataDrivenDev\DDD_SAMPLE2\obj\Debug\net10.0\DDD_SAMPLE2.sourcelink.json
