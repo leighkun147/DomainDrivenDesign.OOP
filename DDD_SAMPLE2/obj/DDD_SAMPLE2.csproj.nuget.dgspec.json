@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE2\\DDD_SAMPLE2.csproj": {}
+    "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE2/DDD_SAMPLE2.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE2\\DDD_SAMPLE2.csproj": {
+    "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE2/DDD_SAMPLE2.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE2\\DDD_SAMPLE2.csproj",
+        "projectUniqueName": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE2/DDD_SAMPLE2.csproj",
         "projectName": "DDD_SAMPLE2",
-        "projectPath": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE2\\DDD_SAMPLE2.csproj",
-        "packagesPath": "C:\\Users\\Leykun Hagos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE2\\obj\\",
+        "projectPath": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE2/DDD_SAMPLE2.csproj",
+        "packagesPath": "/home/leykun/.nuget/packages/",
+        "outputPath": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE2/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Leykun Hagos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/home/leykun/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
@@ -61,7 +61,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "/home/leykun/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

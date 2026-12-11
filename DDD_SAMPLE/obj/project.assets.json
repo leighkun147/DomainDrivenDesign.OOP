@@ -2947,19 +2947,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Leykun Hagos\\.nuget\\packages\\": {}
+    "/home/leykun/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE\\DDD_SAMPLE.csproj",
+      "projectUniqueName": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE/DDD_SAMPLE.csproj",
       "projectName": "DDD_SAMPLE",
-      "projectPath": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE\\DDD_SAMPLE.csproj",
-      "packagesPath": "C:\\Users\\Leykun Hagos\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Leykun Hagos\\Desktop\\git_repos\\OOP_DataDrivenDev\\DDD_SAMPLE\\obj\\",
+      "projectPath": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE/DDD_SAMPLE.csproj",
+      "packagesPath": "/home/leykun/.nuget/packages/",
+      "outputPath": "/home/leykun/Desktop/ year 2026-2027/object oriented programming/DomainDrivenDesign.OOP/DDD_SAMPLE/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Leykun Hagos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/leykun/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -3024,7 +3024,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/leykun/.local/share/dotnetup/dotnet/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
