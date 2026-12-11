@@ -7,5 +7,10 @@ public class Student
     public string Name { get; set; }= "";
     public string Lastname { get; set; }= "";
     public string  Fullname => Name + " " + Lastname ; 
-    public float GPA { get; set; }
+    public decimal GPA { get; set; }
+
+    public override string ToString()
+    {
+        return $"{ID} ===> {Fullname} ===>{GPA}";
+    }
 }

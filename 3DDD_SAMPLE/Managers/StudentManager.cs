@@ -25,7 +25,7 @@ public class StudentManager : IStudentManager
 
     public List<Student> GetALL()
     {
-     return Context.Students.ToList();
+     return Context.Students.ToList<Student>();
     }
 
     public Student GetStudent(int id)
